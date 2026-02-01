@@ -1,0 +1,46 @@
+body{
+  background: white;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+
+.canvas{
+  border: 5px solid rgb(219, 74, 171);
+  border-radius: 5px;
+  background: palevioletred;
+  padding: 2em;
+  width:80vw;
+  text-align: center;
+
+}
+.image{
+  
+  width: 50%;
+  height: 50%;
+}
+
+h2{
+  font-size: 2rem;
+}
+.button{
+  padding: 1em 0;
+  width:70%;
+  font-size: 1.2em;
+  
+  
+}
+
+.button1{
+  width:125px;
+  background-color: #AEDEFC;
+  color:black;
+  position: relative; 
+  margin-right:25px;
+}
+
+.button2{
+  width: 125px;
+  transition: "transform 0.4s ease",
+
+}
